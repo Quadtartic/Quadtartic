@@ -3,8 +3,7 @@
 
 **Let's Build Stuff!**
 
-I'm an IT student with a background in software development, databases, and tinkering with hardware. Right now, I'm focused on building practical projects and transitioning my skills toward data analysis and data engineering.
-
+I'm an IT student with a background in software development, databases, and tinkering with hardware. 
 ---
 
 ### 🛠️ Tech Stack
